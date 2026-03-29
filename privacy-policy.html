@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Sheet Tools Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .content {
+            padding: 60px 80px;
+        }
+        
+        .metadata {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            background: #f1f5f9;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 14px;
+            color: #64748b;
+        }
+        
+        .metadata .effective {
+            font-weight: 600;
+            color: #1e293b;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            padding: 20px 80px;
+            background: white;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .nav-links a {
+            color: #1a73e8;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        
+        .nav-links a:hover {
+            background: #e8f0fe;
+        }
+        
+        .nav-links a.active {
+            background: #1a73e8;
+            color: white;
+        }
+        
+        h2 {
+            color: #0f172a;
+            font-size: 24px;
+            font-weight: 700;
+            margin-top: 48px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e8f0fe;
+        }
+        
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        
+        h3 {
+            color: #334155;
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        
+        p {
+            margin-bottom: 16px;
+            color: #475569;
+            font-size: 16px;
+        }
+        
+        ul {
+            margin: 16px 0;
+            padding-left: 24px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            color: #475569;
+            font-size: 16px;
+        }
+        
+        strong {
+            color: #1e293b;
+            font-weight: 600;
+        }
+        
+        .highlight-box {
+            background: #e8f0fe;
+            border-left: 4px solid #1a73e8;
+            padding: 20px 24px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .highlight-box p {
+            margin-bottom: 0;
+            color: #1e293b;
+        }
+        
+        .warning-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 20px 24px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #e8f0fe 0%, #f1f5f9 100%);
+            padding: 32px;
+            border-radius: 12px;
+            margin-top: 48px;
+            border: 1px solid #cbd5e1;
+        }
+        
+        .contact-box h2 {
+            margin-top: 0;
+            border: none;
+            padding-bottom: 0;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .contact-item .icon {
+            width: 40px;
+            height: 40px;
+            background: #1a73e8;
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 40px 80px;
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 24px;
+        }
+        
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            padding-top: 24px;
+            border-top: 1px solid #334155;
+            font-size: 14px;
+        }
+        
+        .toc {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        
+        .toc h3 {
+            margin-top: 0;
+            color: #1e293b;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .toc li {
+            margin-bottom: 8px;
+        }
+        
+        .toc a {
+            color: #1a73e8;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        
+        .toc a:hover {
+            color: #1557b0;
+            padding-left: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            .content, .metadata, .nav-links, .footer {
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🔒 Sheet Tools Pro</h1>
+        <p>Professional Spreadsheet Management Add-on</p>
+    </div>
+    
+    <div class="container">
+        <div class="nav-links">
+            <a href="#" class="active">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+        </div>
+        
+        <div class="metadata">
+            <div class="effective">Effective Date: <strong>March 29, 2026</strong></div>
+            <div>Last Updated: March 29, 2026</div>
+        </div>
+        
+        <div class="content">
+            <div class="toc">
+                <h3>📑 Table of Contents</h3>
+                <ul>
+                    <li><a href="#overview">1. Overview</a></li>
+                    <li><a href="#information">2. Information We Collect</a></li>
+                    <li><a href="#usage">3. How We Use Your Data</a></li>
+                    <li><a href="#permissions">4. Permissions Required</a></li>
+                    <li><a href="#storage">5. Data Storage</a></li>
+                    <li><a href="#security">6. Security Measures</a></li>
+                    <li><a href="#rights">7. Your Rights</a></li>
+                    <li><a href="#contact">8. Contact Information</a></li>
+                </ul>
+            </div>
+
+            <h2 id="overview">1. Overview</h2>
+            <p>Sheet Tools Pro ("we", "our", "the Add-on", or "the Service") is committed to protecting your privacy and ensuring transparency in how we handle your data. This Privacy Policy explains our practices regarding data collection, usage, and protection when you use our Google Sheets Add-on.</p>
+            
+            <div class="highlight-box">
+                <p><strong>Key Point:</strong> We do not collect, store, or transmit your personal data or spreadsheet content to any external servers. All operations occur within Google's secure infrastructure.</p>
+            </div>
+
+            <h2 id="information">2. Information We Collect</h2>
+            <p>Sheet Tools Pro operates with a <strong>privacy-first approach</strong>. Here's what we do and don't collect:</p>
+            
+            <h3>2.1 What We DO NOT Collect</h3>
+            <ul>
+                <li>❌ <strong>Personal Information:</strong> No names, email addresses, or contact details</li>
+                <li>❌ <strong>Spreadsheet Data:</strong> No content, formulas, or values from your sheets</li>
+                <li>❌ <strong>Usage Analytics:</strong> No tracking of your actions or behavior</li>
+                <li>❌ <strong>Device Information:</strong> No hardware or software details</li>
+                <li>❌ <strong>Location Data:</strong> No geographic information</li>
+                <li>❌ <strong>Cookies:</strong> No tracking cookies or identifiers</li>
+            </ul>
+            
+            <h3>2.2 What We DO Access (Temporarily)</h3>
+            <ul>
+                <li>✅ <strong>Active Spreadsheet:</strong> Only the sheet you're currently working on</li>
+                <li>✅ <strong>Selected Ranges:</strong> Only when you explicitly request operations</li>
+                <li>✅ <strong>Sheet Metadata:</strong> Names and basic properties for display purposes</li>
+            </ul>
+            
+            <p><em>All access is temporary and occurs only during active use of the Add-on's features.</em></p>
+
+            <h2 id="usage">3. How We Use Your Data</h2>
+            <p>The Add-on accesses your Google Sheets data solely to perform the operations you request:</p>
+            
+            <ul>
+                <li><strong>Data Cleanup:</strong> Remove duplicates, trim spaces, format text</li>
+                <li><strong>Sheet Management:</strong> Hide, protect, rename, or organize sheets</li>
+                <li><strong>Bulk Operations:</strong> Apply changes across multiple sheets simultaneously</li>
+                <li><strong>Formatting:</strong> Apply styles, colors, and number formats</li>
+                <li><strong>Data Tools:</strong> Find & replace, copy data, calculate statistics</li>
+            </ul>
+            
+            <div class="highlight-box">
+                <p><strong>Processing Location:</strong> All data processing happens within Google Apps Script's secure environment. No data leaves Google's infrastructure or is transmitted to external servers.</p>
+            </div>
+
+            <h2 id="permissions">4. Permissions Required</h2>
+            <p>Sheet Tools Pro requests specific Google OAuth scopes necessary for functionality:</p>
+            
+            <h3>4.1 Required Permissions</h3>
+            <ul>
+                <li><strong>spreadsheets.currentonly:</strong> View and manage spreadsheets that this application has been installed in</li>
+                <li><strong>script.container.ui:</strong> Display and run third-party web content in prompts and sidebars</li>
+            </ul>
+            
+            <h3>4.2 Why These Permissions?</h3>
+            <ul>
+                <li><strong>Spreadsheet Access:</strong> Enables reading and modifying sheet data based on your explicit actions</li>
+                <li><strong>UI Display:</strong> Allows the sidebar interface to function within Google Sheets</li>
+            </ul>
+            
+            <div class="warning-box">
+                <p><strong>⚠️ Important:</strong> We use the <code>currentonly</code> scope, meaning we can only access spreadsheets where you've explicitly installed the Add-on. We cannot access other files in your Google Drive.</p>
+            </div>
+
+            <h2 id="storage">5. Data Storage & Retention</h2>
+            <p>Sheet Tools Pro follows a <strong>zero-storage policy</strong> for user data:</p>
+            
+            <h3>5.1 What We Store</h3>
+            <ul>
+                <li><strong>Nothing Externally:</strong> We maintain no external databases, servers, or storage systems</li>
+                <li><strong>Script Properties:</strong> Limited metadata (like saved sheet groups) stored in Google's PropertiesService, accessible only to you</li>
+                <li><strong>Action History:</strong> Temporary undo data stored locally in your spreadsheet's properties (automatically cleared)</li>
+            </ul>
+            
+            <h3>5.2 Where Your Data Lives</h3>
+            <ul>
+                <li>✅ <strong>Your Google Sheets:</strong> All modifications are stored in your own files</li>
+                <li>✅ <strong>Your Google Drive:</strong> Subject to your own Drive storage limits</li>
+                <li>✅ <strong>Google's Infrastructure:</strong> Protected by Google's enterprise-grade security</li>
+            </ul>
+
+            <h2 id="security">6. Security Measures</h2>
+            <p>We implement industry-standard security practices:</p>
+            
+            <ul>
+                <li><strong>OAuth 2.0 Authentication:</strong> Secure, token-based access without password sharing</li>
+                <li><strong>HTTPS Encryption:</strong> All communications encrypted in transit</li>
+                <li><strong>Google Apps Script Sandbox:</strong> Code runs in Google's isolated, secure environment</li>
+                <li><strong>No Third-Party Integrations:</strong> Zero external API calls or data transmissions</li>
+                <li><strong>Minimal Permissions:</strong> Request only what's necessary for functionality</li>
+                <li><strong>Regular Code Reviews:</strong> Continuous security audits and updates</li>
+            </ul>
+            
+            <div class="highlight-box">
+                <p><strong>Your Security Responsibility:</strong> Maintain strong passwords, enable 2FA on your Google account, and review installed add-ons regularly.</p>
+            </div>
+
+            <h2 id="rights">7. Your Rights & Control</h2>
+            <p>You maintain complete control over your data and privacy:</p>
+            
+            <h3>7.1 Access & Control</h3>
+            <ul>
+                <li><strong>View Permissions:</strong> Check granted permissions in Google Account Settings → Security → Third-party apps</li>
+                <li><strong>Revoke Access:</strong> Remove permissions at any time without data loss</li>
+                <li><strong>Uninstall:</strong> Remove the Add-on from Extensions menu</li>
+                <li><strong>Data Portability:</strong> Your data remains in your Google Sheets, fully exportable</li>
+            </ul>
+            
+            <h3>7.2 GDPR Compliance (EU Users)</h3>
+            <ul>
+                <li>✅ <strong>Right to Access:</strong> You always have access to your data (it's in your sheets)</li>
+                <li>✅ <strong>Right to Rectification:</strong> Modify or correct data at any time</li>
+                <li>✅ <strong>Right to Erasure:</strong> Delete data or uninstall the Add-on</li>
+                <li>✅ <strong>Right to Data Portability:</strong> Export your sheets anytime</li>
+                <li>✅ <strong>Right to Object:</strong> Stop using the Add-on or revoke permissions</li>
+            </ul>
+
+            <h2>8. Third-Party Services</h2>
+            <p>Sheet Tools Pro does not integrate with, share data with, or transmit information to any third-party services, including:</p>
+            <ul>
+                <li>❌ Analytics platforms (Google Analytics, Mixpanel, etc.)</li>
+                <li>❌ Advertising networks</li>
+                <li>❌ Social media integrations</li>
+                <li>❌ External APIs or web services</li>
+                <li>❌ Cloud storage providers</li>
+            </ul>
+
+            <h2>9. Children's Privacy</h2>
+            <p>Sheet Tools Pro does not knowingly collect information from or target children under 13 years of age. The Add-on is designed for general productivity use by adults. If you believe a child has used the Add-on, please contact us immediately.</p>
+
+            <h2>10. International Data Transfers</h2>
+            <p>Since all data remains within Google's infrastructure, international data transfers are governed by Google's data protection practices and comply with applicable regulations including GDPR and CCPA.</p>
+
+            <h2>11. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy to reflect changes in:</p>
+            <ul>
+                <li>Legal requirements or regulations</li>
+                <li>Add-on functionality or features</li>
+                <li>Industry best practices</li>
+            </ul>
+            
+            <p><strong>Notification of Changes:</strong> Material changes will be communicated via the Add-on interface with at least 30 days notice. Continued use after changes constitutes acceptance.</p>
+
+            <h2>12. Legal Basis for Processing (EU Users)</h2>
+            <p>Our legal basis for processing your data under GDPR:</p>
+            <ul>
+                <li><strong>Consent:</strong> By installing and using the Add-on, you provide explicit consent</li>
+                <li><strong>Legitimate Interest:</strong> Providing the requested spreadsheet management functionality</li>
+                <li><strong>Contract Performance:</strong> Delivering the service you've requested</li>
+            </ul>
+
+            <div class="contact-box" id="contact">
+                <h2>📧 Contact Information</h2>
+                <p>For privacy questions, concerns, or requests regarding your data:</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="icon">👨‍💻</div>
+                        <div>
+                            <strong>Developer</strong><br>
+                            Ashutosh Tiwari
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon">📧</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            ashutoshtiwari812790@gmail.com
+                        </div>
+                    </div>
+                </div>
+                
+                <p style="margin-top: 20px;"><strong>Response Time:</strong> We aim to respond to all privacy inquiries within 48 hours.</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="footer-content">
+                <div>
+                    <strong style="color: white;">Sheet Tools Pro</strong><br>
+                    Professional Spreadsheet Management
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                    <a href="mailto:ashutoshtiwari812790@gmail.com">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 Ashutosh Tiwari. All rights reserved.<br>
+                Built with ❤️ for Google Workspace users worldwide.
+            </div>
+        </div>
+    </div>
+</body>
+</html>

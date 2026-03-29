@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Sheet Tools Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .content {
+            padding: 60px 80px;
+        }
+        
+        .metadata {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            background: #f1f5f9;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 14px;
+            color: #64748b;
+        }
+        
+        .metadata .effective {
+            font-weight: 600;
+            color: #1e293b;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            padding: 20px 80px;
+            background: white;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .nav-links a {
+            color: #1a73e8;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        
+        .nav-links a:hover {
+            background: #e8f0fe;
+        }
+        
+        .nav-links a.active {
+            background: #1a73e8;
+            color: white;
+        }
+        
+        h2 {
+            color: #0f172a;
+            font-size: 24px;
+            font-weight: 700;
+            margin-top: 48px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e8f0fe;
+        }
+        
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        
+        h3 {
+            color: #334155;
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        
+        p {
+            margin-bottom: 16px;
+            color: #475569;
+            font-size: 16px;
+        }
+        
+        ul {
+            margin: 16px 0;
+            padding-left: 24px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            color: #475569;
+            font-size: 16px;
+        }
+        
+        strong {
+            color: #1e293b;
+            font-weight: 600;
+        }
+        
+        .highlight-box {
+            background: #e8f0fe;
+            border-left: 4px solid #1a73e8;
+            padding: 20px 24px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .highlight-box p {
+            margin-bottom: 0;
+            color: #1e293b;
+        }
+        
+        .warning-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 20px 24px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .danger-box {
+            background: #fee2e2;
+            border-left: 4px solid #dc2626;
+            padding: 20px 24px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #e8f0fe 0%, #f1f5f9 100%);
+            padding: 32px;
+            border-radius: 12px;
+            margin-top: 48px;
+            border: 1px solid #cbd5e1;
+        }
+        
+        .contact-box h2 {
+            margin-top: 0;
+            border: none;
+            padding-bottom: 0;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .contact-item .icon {
+            width: 40px;
+            height: 40px;
+            background: #1a73e8;
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 40px 80px;
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 24px;
+        }
+        
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            padding-top: 24px;
+            border-top: 1px solid #334155;
+            font-size: 14px;
+        }
+        
+        .toc {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+        
+        .toc h3 {
+            margin-top: 0;
+            color: #1e293b;
+        }
+        
+        .toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .toc li {
+            margin-bottom: 8px;
+        }
+        
+        .toc a {
+            color: #1a73e8;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        
+        .toc a:hover {
+            color: #1557b0;
+            padding-left: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            .content, .metadata, .nav-links, .footer {
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>⚖️ Sheet Tools Pro</h1>
+        <p>Professional Spreadsheet Management Add-on</p>
+    </div>
+    
+    <div class="container">
+        <div class="nav-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="#" class="active">Terms of Service</a>
+        </div>
+        
+        <div class="metadata">
+            <div class="effective">Effective Date: <strong>March 29, 2026</strong></div>
+            <div>Last Updated: March 29, 2026</div>
+        </div>
+        
+        <div class="content">
+            <div class="toc">
+                <h3>📑 Table of Contents</h3>
+                <ul>
+                    <li><a href="#agreement">1. Agreement to Terms</a></li>
+                    <li><a href="#service">2. Description of Service</a></li>
+                    <li><a href="#license">3. License & Restrictions</a></li>
+                    <li><a href="#responsibilities">4. User Responsibilities</a></li>
+                    <li><a href="#data">5. Data & Privacy</a></li>
+                    <li><a href="#disclaimers">6. Disclaimers & Warranties</a></li>
+                    <li><a href="#liability">7. Limitation of Liability</a></li>
+                    <li><a href="#modifications">8. Service Modifications</a></li>
+                    <li><a href="#termination">9. Termination</a></li>
+                    <li><a href="#contact">10. Contact & Disputes</a></li>
+                </ul>
+            </div>
+
+            <h2 id="agreement">1. Agreement to Terms</h2>
+            <p>These Terms of Service ("Terms", "Agreement") constitute a legally binding agreement between you ("User", "you", or "your") and Ashutosh Tiwari ("Developer", "we", "us", or "our") concerning your use of the Sheet Tools Pro Google Sheets Add-on ("the Add-on", "Service", "Software").</p>
+            
+            <div class="highlight-box">
+                <p><strong>Important:</strong> By installing, accessing, or using Sheet Tools Pro, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree to these Terms, you must not install or use the Add-on.</p>
+            </div>
+            
+            <p><strong>Acceptance of Terms:</strong></p>
+            <ul>
+                <li>You represent that you are at least 18 years of age or the age of majority in your jurisdiction</li>
+                <li>If using on behalf of an organization, you have authority to bind that entity to these Terms</li>
+                <li>You agree to comply with all applicable local, state, national, and international laws</li>
+            </ul>
+
+            <h2 id="service">2. Description of Service</h2>
+            <p>Sheet Tools Pro is a Google Workspace Add-on that enhances Google Sheets functionality by providing:</p>
+            
+            <h3>2.1 Core Features</h3>
+            <ul>
+                <li><strong>Data Cleanup:</strong> Remove duplicates, trim whitespace, standardize formats</li>
+                <li><strong>Sheet Management:</strong> Hide, protect, rename, delete, copy sheets in bulk</li>
+                <li><strong>Formatting Tools:</strong> Apply styles, colors, borders, number formats across multiple sheets</li>
+                <li><strong>Bulk Operations:</strong> Find & replace, clear content, protect ranges simultaneously</li>
+                <li><strong>Automation:</strong> Quick-access shortcuts and batch processing capabilities</li>
+            </ul>
+            
+            <h3>2.2 Service Characteristics</h3>
+            <ul>
+                <li><strong>Free of Charge:</strong> The Add-on is provided at no cost</li>
+                <li><strong>As-Is Basis:</strong> No guaranteed features, uptime, or support</li>
+                <li><strong>Cloud-Based:</strong> Operates within Google's infrastructure</li>
+                <li><strong>No Installation:</strong> Runs directly in Google Sheets without downloads</li>
+            </ul>
+
+            <h2 id="license">3. License & Restrictions</h2>
+            <h3>3.1 License Grant</h3>
+            <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to use Sheet Tools Pro for personal or commercial spreadsheet management purposes.</p>
+            
+            <h3>3.2 Restrictions - You May NOT:</h3>
+            <ul>
+                <li>❌ Copy, modify, or create derivative works of the Add-on</li>
+                <li>❌ Reverse engineer, decompile, or disassemble the software</li>
+                <li>❌ Remove, alter, or obscure any proprietary notices</li>
+                <li>❌ Rent, lease, lend, sell, or sublicense the Add-on</li>
+                <li>❌ Use the Add-on to violate any laws or third-party rights</li>
+                <li>❌ Attempt to gain unauthorized access to systems or networks</li>
+                <li>❌ Use automated scripts to abuse or overload the service</li>
+                <li>❌ Redistribute or republish the Add-on code</li>
+            </ul>
+            
+            <h3>3.3 Intellectual Property</h3>
+            <p>Sheet Tools Pro, including all code, design, graphics, user interface, functionality, and documentation, is the exclusive property of Ashutosh Tiwari and is protected by:</p>
+            <ul>
+                <li>International copyright laws</li>
+                <li>Trademark regulations</li>
+                <li>Trade secret protections</li>
+                <li>Other applicable intellectual property rights</li>
+            </ul>
+
+            <h2 id="responsibilities">4. User Responsibilities</h2>
+            <p>When using Sheet Tools Pro, you agree to:</p>
+            
+            <h3>4.1 Account Security</h3>
+            <ul>
+                <li>✅ Maintain the security of your Google account credentials</li>
+                <li>✅ Enable two-factor authentication when possible</li>
+                <li>✅ Immediately notify Google of any unauthorized access</li>
+                <li>✅ Be responsible for all activities under your account</li>
+            </ul>
+            
+            <h3>4.2 Data Management</h3>
+            <ul>
+                <li>✅ Create backups before performing bulk operations</li>
+                <li>✅ Review actions before execution, especially deletions</li>
+                <li>✅ Use the "Undo" feature when available</li>
+                <li>✅ Verify results after operations complete</li>
+            </ul>
+            
+            <h3>4.3 Lawful Use</h3>
+            <ul>
+                <li>✅ Use the Add-on only for legal purposes</li>
+                <li>✅ Comply with Google Workspace Terms of Service</li>
+                <li>✅ Respect intellectual property rights</li>
+                <li>✅ Not use for any harmful, fraudulent, or malicious activities</li>
+            </ul>
+            
+            <div class="warning-box">
+                <p><strong>⚠️ Critical Warning:</strong> Operations like "Delete All Sheets Except" or "Clear All Data" are irreversible. Always maintain backups of important data. The Developer is not responsible for data loss resulting from your use of the Add-on.</p>
+            </div>
+
+            <h2 id="data">5. Data & Privacy</h2>
+            <h3>5.1 Data Processing</h3>
+            <p>Sheet Tools Pro processes your spreadsheet data solely to perform requested operations. Key principles:</p>
+            <ul>
+                <li><strong>No External Storage:</strong> No data is stored on external servers</li>
+                <li><strong>No Tracking:</strong> No analytics, cookies, or user behavior monitoring</li>
+                <li><strong>No Third-Party Sharing:</strong> Data is never shared with advertisers or partners</li>
+                <li><strong>Google Infrastructure:</strong> All processing occurs within Google's secure environment</li>
+            </ul>
+            
+            <h3>5.2 Permissions</h3>
+            <p>The Add-on requires specific OAuth permissions:</p>
+            <ul>
+                <li><strong>spreadsheets.currentonly:</strong> View and manage spreadsheets where installed</li>
+                <li><strong>script.container.ui:</strong> Display the Add-on interface</li>
+            </ul>
+            <p>These permissions are necessary for core functionality and cannot be reduced.</p>
+            
+            <h3>5.3 Privacy Policy</h3>
+            <p>For detailed information about data handling, please review our <a href="privacy-policy.html" style="color: #1a73e8; font-weight: 600;">Privacy Policy</a>.</p>
+
+            <h2 id="disclaimers">6. Disclaimers & Warranties</h2>
+            <div class="danger-box">
+                <p><strong>🚨 CRITICAL LEGAL NOTICE:</strong></p>
+                <p>SHEET TOOLS PRO IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:</p>
+                <ul style="margin-top: 12px;">
+                    <li>❌ MERCHANTABILITY</li>
+                    <li>❌ FITNESS FOR A PARTICULAR PURPOSE</li>
+                    <li>❌ NON-INFRINGEMENT</li>
+                    <li>❌ ACCURACY OR RELIABILITY</li>
+                    <li>❌ ERROR-FREE OPERATION</li>
+                    <li>❌ UNINTERRUPTED AVAILABILITY</li>
+                    <li>❌ SECURITY FROM BUGS OR VIRUSES</li>
+                </ul>
+            </div>
+            
+            <h3>6.1 No Guarantee of Results</h3>
+            <p>The Developer does not warrant that:</p>
+            <ul>
+                <li>The Add-on will meet your specific requirements</li>
+                <li>Operations will produce expected results in all scenarios</li>
+                <li>The service will be available at all times</li>
+                <li>Defects will be corrected promptly or at all</li>
+            </ul>
+            
+            <h3>6.2 Third-Party Dependencies</h3>
+            <p>Sheet Tools Pro relies on Google Workspace infrastructure. Outages, changes, or limitations in Google's services may affect the Add-on's functionality without notice.</p>
+
+            <h2 id="liability">7. Limitation of Liability</h2>
+            <h3>7.1 No Liability for Damages</h3>
+            <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL ASHUTOSH TIWARI BE LIABLE FOR ANY:</p>
+            <ul>
+                <li><strong>Direct Damages:</strong> Loss of data, files, or spreadsheet content</li>
+                <li><strong>Indirect Damages:</strong> Lost profits, business interruption, or lost revenue</li>
+                <li><strong>Consequential Damages:</strong> Inability to use Google Sheets or related services</li>
+                <li><strong>Incidental Damages:</strong> Time spent recovering or recreating data</li>
+                <li><strong>Special Damages:</strong> Any unforeseen consequences of Add-on use</li>
+            </ul>
+            
+            <h3>7.2 User Assumption of Risk</h3>
+            <p>You expressly understand and agree that:</p>
+            <ul>
+                <li>You use Sheet Tools Pro at your own risk</li>
+                <li>You are solely responsible for any damage to your data</li>
+                <li>The Developer is not liable for erroneous operations or misuse</li>
+                <li>Maximum liability, if any, is limited to $0 USD (zero dollars)</li>
+            </ul>
+            
+            <h3>7.3 Jurisdiction-Specific Rights</h3>
+            <p>Some jurisdictions do not allow the exclusion of certain warranties or limitation of liability. In such cases, our liability will be limited to the maximum extent permitted by law.</p>
+
+            <h2 id="modifications">8. Service Modifications & Updates</h2>
+            <h3>8.1 Right to Modify</h3>
+            <p>We reserve the right, at our sole discretion, to:</p>
+            <ul>
+                <li>Modify, update, or enhance the Add-on's features</li>
+                <li>Remove or deprecate functionality</li>
+                <li>Change the user interface or workflow</li>
+                <li>Discontinue the service temporarily or permanently</li>
+                <li>Impose usage limits or restrictions</li>
+            </ul>
+            
+            <h3>8.2 Terms Updates</h3>
+            <p>These Terms may be updated periodically. Changes will be indicated by updating the "Last Updated" date. Material changes may be communicated via:</p>
+            <ul>
+                <li>In-app notifications within the Add-on sidebar</li>
+                <li>Email to registered users (if applicable)</li>
+                <li>Updated documentation pages</li>
+            </ul>
+            <p><strong>Continued use after changes constitutes acceptance of revised Terms.</strong></p>
+
+            <h2 id="termination">9. Termination</h2>
+            <h3>9.1 User-Initiated Termination</h3>
+            <p>You may stop using the Add-on at any time by:</p>
+            <ul>
+                <li>Uninstalling from Extensions → Add-ons → Manage add-ons</li>
+                <li>Revoking permissions in Google Account Settings → Security → Third-party apps</li>
+                <li>Ceasing all use of the software</li>
+            </ul>
+            
+            <h3>9.2 Developer-Initiated Termination</h3>
+            <p>We may suspend or terminate your access if:</p>
+            <ul>
+                <li>You violate these Terms of Service</li>
+                <li>You engage in abusive or harmful behavior</li>
+                <li>Required by law or legal process</li>
+                <li>The Add-on is discontinued for all users</li>
+            </ul>
+            
+            <h3>9.3 Effects of Termination</h3>
+            <ul>
+                <li>Your license to use the Add-on immediately terminates</li>
+                <li>You must cease all use of the software</li>
+                <li>Sections on Disclaimers, Liability, and Indemnification survive termination</li>
+                <li>Your spreadsheet data remains unaffected (it's stored in your Google account)</li>
+            </ul>
+
+            <h2>10. Additional Legal Provisions</h2>
+            <h3>10.1 Indemnification</h3>
+            <p>You agree to indemnify, defend, and hold harmless Ashutosh Tiwari from any claims, damages, losses, liabilities, and expenses (including legal fees) arising from:</p>
+            <ul>
+                <li>Your use or misuse of the Add-on</li>
+                <li>Violation of these Terms</li>
+                <li>Infringement of third-party rights</li>
+                <li>Your spreadsheet data or content</li>
+            </ul>
+            
+            <h3>10.2 Governing Law</h3>
+            <p>These Terms shall be governed by and construed in accordance with applicable laws, without regard to conflict of law principles. Any disputes shall be resolved in the courts of appropriate jurisdiction.</p>
+            
+            <h3>10.3 Severability</h3>
+            <p>If any provision of these Terms is found to be invalid, illegal, or unenforceable, the remaining provisions shall continue in full force and effect.</p>
+            
+            <h3>10.4 Entire Agreement</h3>
+            <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and the Developer regarding Sheet Tools Pro and supersede all prior agreements.</p>
+            
+            <h3>10.5 No Waiver</h3>
+            <p>Failure to enforce any right or provision of these Terms does not constitute a waiver of that right or provision.</p>
+            
+            <h3>10.6 Assignment</h3>
+            <p>You may not assign or transfer these Terms without written consent. We may assign our rights and obligations without restriction.</p>
+
+            <h2>11. Support & Feedback</h2>
+            <h3>11.1 Support Availability</h3>
+            <p>Support is provided on a voluntary, best-effort basis:</p>
+            <ul>
+                <li>No guaranteed response times</li>
+                <li>No obligation to fix bugs or add features</li>
+                <li>Support may be limited or unavailable</li>
+            </ul>
+            
+            <h3>11.2 User Feedback</h3>
+            <p>If you provide suggestions, ideas, or feedback:</p>
+            <ul>
+                <li>You grant us a perpetual, worldwide, royalty-free license to use it</li>
+                <li>We are not obligated to implement suggestions</li>
+                <li>No compensation will be provided for feedback</li>
+            </ul>
+
+            <h2>12. Compliance & Export</h2>
+            <p>You agree to comply with all applicable laws, including:</p>
+            <ul>
+                <li>Export control regulations</li>
+                <li>Data protection laws (GDPR, CCPA, etc.)</li>
+                <li>Intellectual property laws</li>
+                <li>Google Workspace acceptable use policies</li>
+            </ul>
+
+            <div class="contact-box" id="contact">
+                <h2>📧 Contact & Legal Information</h2>
+                <p>For questions, concerns, or legal matters regarding these Terms:</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="icon">👨‍💻</div>
+                        <div>
+                            <strong>Developer</strong><br>
+                            Ashutosh Tiwari
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon">📧</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            ashutoshtiwari812790@gmail.com
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid #cbd5e1;">
+                    <p><strong>⚖️ Legal Disputes:</strong> For legal matters, please send a detailed written notice via email with "Sheet Tools Pro - Legal Notice" in the subject line. We aim to resolve disputes amicably before formal proceedings.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="footer-content">
+                <div>
+                    <strong style="color: white;">Sheet Tools Pro</strong><br>
+                    Professional Spreadsheet Management
+                </div>
+                <div class="footer-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="mailto:ashutoshtiwari812790@gmail.com">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 Ashutosh Tiwari. All rights reserved.<br>
+                Built with ❤️ for Google Workspace users worldwide.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
